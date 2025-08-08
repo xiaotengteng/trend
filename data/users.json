@@ -1,0 +1,15 @@
+[
+  {
+    "id": "user_1752133618397_9ru6nizas",
+    "firstName": "tom",
+    "lastName": "ma",
+    "email": "ludongteng@gmail.com",
+    "phone": "18500780787",
+    "city": "Beijing",
+    "passwordHash": "$2b$12$Gar43ZzfLNZnqLZ/rUtWueNOb4b6fOoN6HKgT8kIKn5u6VF/TraPi",
+    "newsletter": true,
+    "registeredAt": "2025-07-10T07:46:58.397Z",
+    "status": "active",
+    "memberLevel": "bronze"
+  }
+]
